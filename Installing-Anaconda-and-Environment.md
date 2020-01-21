@@ -13,5 +13,13 @@ There are two primary ways to install Anaconda and the required environment.  Th
 conda env create -f analysis_in_gis.yml
 ~~~ 
 
-#### Installing an environment manually
-* Start by opening a 
+#### Alternative: Installing an environment manually
+* Open an Anaconda Prompt
+* Create an environment manually by running "conda create --name analysis_in_gis --clone base"
+* Activate that environment by running "conda activate analysis_in_gis"
+* Install the main packages with "conda install -c conda-forge cartopy geopandas rasterio rasterstats tifffile geotiff"
+* Use pip to install pysal with "pip install pysal"
+
+#### Running Notebooks
+* Open the Anaconda Prompt linked to the analysis_in_gis environment
+* Start jupyter notebook, specifying the root directory you want to work from: "jupyter-notebook --notebook-dir="C:\directory\you\want\to\start\from"
